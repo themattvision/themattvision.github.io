@@ -1,0 +1,24 @@
+{
+ "name": "Agenda 2027",
+ "short_name": "Agenda 2027",
+ "lang": "it",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#eff0f3",
+ "theme_color": "#fff27a",
+ "icons": [
+  {
+   "src": "img/icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
