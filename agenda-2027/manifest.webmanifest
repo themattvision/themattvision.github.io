@@ -19,6 +19,65 @@
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
+  },
+  {
+   "src": "img/icona-piena-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "description": "Impegni, cose da fare, obiettivi, sonno e umore. Tutto il tuo 2027 in un posto solo.",
+ "categories": [
+  "productivity",
+  "lifestyle"
+ ],
+ "shortcuts": [
+  {
+   "name": "La settimana",
+   "url": "./#settimana",
+   "icons": [
+    {
+     "src": "img/icona-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Note",
+   "url": "./#note",
+   "icons": [
+    {
+     "src": "img/icona-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Obiettivi",
+   "url": "./#obiettivi",
+   "icons": [
+    {
+     "src": "img/icona-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "img/app-telefono.webp",
+   "sizes": "488x1055",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "La pagina di oggi"
+  },
+  {
+   "src": "img/app-computer.webp",
+   "sizes": "1440x900",
+   "type": "image/webp",
+   "form_factor": "wide",
+   "label": "La pagina di oggi sul computer"
   }
  ]
 }
