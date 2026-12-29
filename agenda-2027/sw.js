@@ -4,7 +4,7 @@ const metti = (r, copia) => caches.open(CASSETTO).then(c => c.put(r, copia));
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil((async () => {
   const c = await caches.open(CASSETTO), r = await fetch('./', { cache: 'reload' }); await c.put('./', r.clone());
   // La prima volta salva anche i file che la pagina chiama.
-  const file = [...new Set([...(await r.text()).matchAll(/(?:src|href)="([^"#]+)"/g)].map(m => m[1]).filter(u => u.startsWith('/')))]; await Promise.allSettled([...file, 'img/immy.webp', 'img/trascrivi.webp'].map(u => c.add(u)));
+  const file = [...new Set([...(await r.text()).matchAll(/(?:src|href)="([^"#]+)"/g)].map(m => m[1]).filter(u => u.startsWith('/')))]; await Promise.allSettled([...file, 'img/immy-bene.webp', 'img/immy-sonno.webp', 'img/immy-cosi.webp', 'img/robottino.webp'].map(u => c.add(u)));
 })()); });
 self.addEventListener('activate', e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k.startsWith('agenda-2027') && k !== CASSETTO) await caches.delete(k); await self.clients.claim(); })()));
 self.addEventListener('fetch', e => {

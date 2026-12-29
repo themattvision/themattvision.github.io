@@ -1,0 +1,5 @@
+:HL["/agenda-2027/_next/static/chunks/0j4iq1-9tx4ky.css","style"]
+:HL["/agenda-2027/_next/static/chunks/25gm1ehrm9urc.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"inizia","h":96,"c":"$Q2"}]]
+0:{"b":"eRfLzx2XVCk0h-iuDqd8X","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
