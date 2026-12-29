@@ -1,4 +1,4 @@
-:HL["/agenda-2027/_next/static/chunks/2f68vvxx59q45.css","style"]
+:HL["/agenda-2027/_next/static/chunks/0cby1zzs_s7q6.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"LL_gcK9gHGNpxc3atjR2B","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"2T9_J8j3S39Wkdrceq-fQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
